@@ -1,0 +1,96 @@
+# depslib dependency file v1.0
+1732191457 source:c:\users\pc\desktop\documentos word e excel\trabalho 2\trabalho 2\logo.c
+
+1732211708 source:c:\users\pc\desktop\documentos word e excel\trabalho 2\trabalho 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1732191448 source:c:\users\pc\desktop\documentos word e excel\trabalho 2\trabalho 2\menus.c
+
+1731961232 source:c:\users\alunos\desktop\aula gustavo\trabalho 2\trabalho 2\logo.c
+
+1731968996 source:c:\users\alunos\desktop\aula gustavo\trabalho 2\trabalho 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1731961408 source:c:\users\alunos\desktop\aula gustavo\trabalho 2\trabalho 2\menus.c
+
+1732799716 source:c:\users\alunos\desktop\trabalho 2\logo.c
+
+1732799678 source:c:\users\alunos\desktop\trabalho 2\menus.c
+
+1732836112 source:c:\users\alunos\desktop\trabalho 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+
+1732276858 source:c:\users\pc\desktop\documentos word e excel\trabalho 2\logo.c
+
+1732276885 source:c:\users\pc\desktop\documentos word e excel\trabalho 2\menus.c
+
+1732277377 source:c:\users\pc\desktop\documentos word e excel\trabalho 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+
+1732322245 source:c:\users\leand\onedrive\documentos\Área de trabalho\trabalho 2\logo.c
+
+1732619762 source:c:\users\leand\onedrive\documentos\Área de trabalho\trabalho 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+
+1732322245 source:c:\users\leand\onedrive\documentos\Área de trabalho\trabalho 2\menus.c
+
+1732799716 source:c:\users\pc\desktop\documentos word e excel\m\trabalho 2\logo.c
+
+1732799678 source:c:\users\pc\desktop\documentos word e excel\m\trabalho 2\menus.c
+
+1732817264 source:c:\users\pc\desktop\documentos word e excel\m\trabalho 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+
+1740853146 source:c:\users\mathe\onedrive\desktop\c\trabalho 2 2024\trabalho 2\logo.c
+
+1740853146 source:c:\users\mathe\onedrive\desktop\c\trabalho 2 2024\trabalho 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+
+1740853146 source:c:\users\mathe\onedrive\desktop\c\trabalho 2 2024\trabalho 2\menus.c
+
+1740853146 source:c:\users\mathe\onedrive\desktop\unifucamp\c\trabalho 2 2024\trabalho 2\logo.c
+
+1740853146 source:c:\users\mathe\onedrive\desktop\unifucamp\c\trabalho 2 2024\trabalho 2\menus.c
+
+1740853146 source:c:\users\mathe\onedrive\desktop\unifucamp\estrutura de dados i\1º bimestre\trabalho 2 2024\trabalho 2\logo.c
+
+1743028087 source:c:\users\mathe\onedrive\desktop\unifucamp\estrutura de dados i\1º bimestre\trabalho 2 2024\trabalho 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+
+1740853146 source:c:\users\mathe\onedrive\desktop\unifucamp\estrutura de dados i\1º bimestre\trabalho 2 2024\trabalho 2\menus.c
+
+1740853146 source:c:\users\mathe\onedrive\desktop\unifucamp\3º periodo\estrutura de dados i\1º bimestre\trabalho 2 2024\trabalho 2\logo.c
+
+1743028087 source:c:\users\mathe\onedrive\desktop\unifucamp\3º periodo\estrutura de dados i\1º bimestre\trabalho 2 2024\trabalho 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<string.h>
+
+1740853146 source:c:\users\mathe\onedrive\desktop\unifucamp\3º periodo\estrutura de dados i\1º bimestre\trabalho 2 2024\trabalho 2\menus.c
+
